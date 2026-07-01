@@ -29,5 +29,5 @@
 - Office Supplies contribute the most to overall sales
 - Higher discounts are associated with reduced profitability, highlighting a potential pricing risk
 
-**Outcome**
+**Outcomes**
 A structured, easy-to-understand dashboard was created to highlight performance trends, compare categories, and identify the relationship between discounts and profits. The visualizations provide actionable insights that support better business decision-making.
